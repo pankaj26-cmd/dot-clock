@@ -31,3 +31,10 @@ The app source is provided; this environment has no Android SDK or Gradle/JDK in
 - A dim night mode and adjustable dot density.
 
 These ideas are not implemented in this starter app.
+
+---
+
+## License & Copyright
+
+Copyright © 2026 **Pankaj Yadav** ([@pankaj26-cmd](https://github.com/pankaj26-cmd)).  
+Licensed under the [MIT License](LICENSE). All original code, design, and assets of **Dot Clock** are copyrighted by Pankaj Yadav.
